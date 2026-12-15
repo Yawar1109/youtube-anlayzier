@@ -3,7 +3,7 @@ import streamlit as st
 from groq import Groq
 from youtube_transcript_api import YouTubeTranscriptApi
 
-MODEL = "llama-3.3-70b-versatile"   # free Groq model
+MODEL = "openai/gpt-oss-20b"  # free Groq model
 MAX_CHARS = 24000                    # keep transcript within free-tier limits
 
 st.set_page_config(page_title="YouTube Summarizer", page_icon="🎬")
